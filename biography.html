@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eman Tahir Abbasi | Biography</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600&family=Outfit:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <input type="checkbox" id="theme-toggle" class="theme-toggle-input">
+
+    <div class="app-container">
+        <header class="mobile-header">
+            <div class="mobile-logo-container">
+                <span class="logo-text">EMAN</span>
+            </div>
+            <div class="mobile-controls">
+                <label for="theme-toggle" class="theme-btn-label mobile-theme-label" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </label>
+                <input type="checkbox" id="menu-toggle" class="menu-toggle-input">
+                <label for="menu-toggle" class="hamburger-menu" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </label>
+                <nav class="mobile-nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="biography.html">Biography</a></li>
+                        <li><a href="skills.html">Skills</a></li>
+                        <li><a href="education.html">Education</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <header class="desktop-header">
+            <div class="logo">
+                <h1>EMAN</h1>
+                <span class="logo-sub">TAHIR ABBASI</span>
+            </div>
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li><a href="biography.html" class="nav-link active-indicator"><i class="fa-solid fa-user"></i> Biography</a></li>
+                    <li><a href="skills.html" class="nav-link"><i class="fa-solid fa-code"></i> Skills</a></li>
+                    <li><a href="education.html" class="nav-link"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+                    <li><a href="portfolio.html" class="nav-link"><i class="fa-solid fa-briefcase"></i> Portfolio</a></li>
+                    <li><a href="contact.html" class="nav-link"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+                </ul>
+            </nav>
+            <div class="desktop-header-right">
+                <div class="theme-switch-container">
+                    <span class="theme-label-text">Dark Mode</span>
+                    <label for="theme-toggle" class="theme-toggle-switch">
+                        <span class="switch-slider"></span>
+                    </label>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/EmanTahirAbbasi" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/eman-tahir-abbasi-1a654a308" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://x.com/AbbasiAeman" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/shotsbyeman_?igsh=MWJuNmxjeTgxdXI0dw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <section class="section about-section">
+                <h2 class="section-title">Biography</h2>
+                <div class="about-grid">
+                    <div class="about-info-card">
+                        <h3>Who I Am</h3>
+                        <p>
+                            I'm an aspiring technology professional pursuing my internship in web Development. I
+                            specialize in designing and engineering custom web layouts that are user focused, fast, and
+                            structured. I believe that writing code is like designing art it requires a balance of
+                            logic, organization, and visual design.
+                        </p>
+                        <p>
+                            When I'm not coding or designing, I enjoy expressing my creativity through photography,
+                            painting, and animation. I also love reading, as it allows me to explore new ideas, gain
+                            different perspectives, and continuously learn. These creative pursuits inspire my problem-solving
+                            approach and help me bring imagination, attention to detail, and fresh ideas into my work..
+                        </p>
+                        <div class="personal-details-grid">
+                            <div class="detail-item"><strong>Location:</strong> Islamabad, Pakistan</div>
+                            <div class="detail-item"><strong>Email:</strong> abbasieman977@email.com</div>
+                            <div class="detail-item"><strong>Availability:</strong> Part Time</div>
+                            <div class="detail-item"><strong>Experience:</strong> Web Development Intern</div>
+                        </div>
+                    </div>
+                    <div class="stats-card">
+                        <div class="stat-box">
+                            <div class="stat-number">3+</div>
+                            <div class="stat-label">Years Learning</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number">3+</div>
+                            <div class="stat-label">Projects Completed</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Technology Skills</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer">
+               
+                <p>Designed and built entirely with HTML5 and CSS3. No Bootstrap, no templates, no JavaScript.</p>
+            </footer>
+        </main>
+    </div>
+</body>
+
+</html>
